@@ -28,7 +28,9 @@ print('list na toevoeging 40 aan het einde van de lijst: ', getallen)  # Het res
 #
 # Verwachte uitkomst: [2, 5, 6, 7, 11, 19, 22]
 # ==========================================
+print("Opdracht 1")
 
+lijst_met_getallen = [2, 4, 7, 11, 19]
 
 
 # ==========================================
